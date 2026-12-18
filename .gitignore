@@ -1,0 +1,2 @@
+# Maven build output (covers modules without their own .gitignore)
+target/
