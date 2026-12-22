@@ -1,0 +1,13 @@
+build:
+  version: "3.0"
+
+
+accounts:
+  message: "Welcome to EazyBank accounts related local APIs"
+  contactDetails:
+    name: "Seif Mosfata - Full Stack Developer"
+    email: "seifeldeenmostafa000@gmail.com"
+  onCallSupport:
+    - (20) 1064598589
+    - (20) 1149240330
+    
