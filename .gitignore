@@ -1,2 +1,8 @@
 # Maven build output (covers modules without their own .gitignore)
 target/
+
+# MySQL data folders bind-mounted by docker-compose (runtime state + generated keys)
+section*/db/
+
+# Per-run Maven logs written by build-scripts/build-images.*
+.build-logs/
